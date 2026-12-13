@@ -86,5 +86,6 @@ temp/
 Thumbs.db
 desktop.ini
 decomp_air.ipynb
-расчет_факторов.ipynb
+plots.ipynb
 arma_arima.ipynb
+prophet_tutorial.ipynb
